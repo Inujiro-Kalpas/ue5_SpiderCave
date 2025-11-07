@@ -1,0 +1,13 @@
+{
+	"SourceFiles": [
+		"C:\\Users\\14679\\Documents\\ZZZ_Fast_UE_Project\\MistyPlanet(1)\\Source\\MistyPlanet\\MistyPlanet.Build.cs",
+		"C:\\Users\\14679\\Documents\\ZZZ_Fast_UE_Project\\MistyPlanet(1)\\Plugins\\glTFRuntime\\Source\\glTFRuntimeEditor\\glTFRuntimeEditor.Build.cs",
+		"C:\\Users\\14679\\Documents\\ZZZ_Fast_UE_Project\\MistyPlanet(1)\\Plugins\\glTFRuntime\\Source\\glTFRuntime\\glTFRuntime.Build.cs",
+		"C:\\Users\\14679\\Documents\\ZZZ_Fast_UE_Project\\MistyPlanet(1)\\Plugins\\Tripo3D\\Source\\Tripo3D\\Tripo3D.Build.cs",
+		"C:\\Users\\14679\\Documents\\ZZZ_Fast_UE_Project\\MistyPlanet(1)\\Plugins\\Tripo3D\\Source\\TripoEditor\\TripoEditor.Build.cs",
+		"C:\\Users\\14679\\Documents\\ZZZ_Fast_UE_Project\\MistyPlanet(1)\\Plugins\\Tripo3D\\Source\\TripoRuntime\\TripoRuntime.Build.cs",
+		"C:\\Users\\14679\\Documents\\ZZZ_Fast_UE_Project\\MistyPlanet(1)\\Source\\MistyPlanet.Target.cs",
+		"C:\\Users\\14679\\Documents\\ZZZ_Fast_UE_Project\\MistyPlanet(1)\\Source\\MistyPlanetEditor.Target.cs"
+	],
+	"EngineVersion": "5.4.4"
+}

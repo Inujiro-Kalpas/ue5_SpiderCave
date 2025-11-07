@@ -1,0 +1,14 @@
+{
+	"Targets": [
+		{
+			"Name": "MistyPlanet",
+			"Path": "..\\Source\\MistyPlanet.Target.cs",
+			"Type": "Game"
+		},
+		{
+			"Name": "MistyPlanetEditor",
+			"Path": "..\\Source\\MistyPlanetEditor.Target.cs",
+			"Type": "Editor"
+		}
+	]
+}

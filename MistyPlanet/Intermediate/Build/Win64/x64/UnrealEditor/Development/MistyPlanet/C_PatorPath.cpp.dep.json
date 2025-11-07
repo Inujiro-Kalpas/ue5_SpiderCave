@@ -1,0 +1,21 @@
+{
+    "Version": "1.2",
+    "Data": {
+        "Source": "c:\\users\\14679\\documents\\zzz_fast_ue_project\\mistyplanet(1)\\source\\mistyplanet\\private\\ai\\c_patorpath.cpp",
+        "ProvidedModule": "",
+        "PCH": "c:\\users\\14679\\documents\\zzz_fast_ue_project\\mistyplanet(1)\\intermediate\\build\\win64\\x64\\mistyplaneteditor\\development\\unrealed\\sharedpch.unrealed.project.valapi.cpp20.h.pch",
+        "Includes": [
+            "c:\\users\\14679\\documents\\zzz_fast_ue_project\\mistyplanet(1)\\intermediate\\build\\win64\\x64\\unrealeditor\\development\\mistyplanet\\definitions.mistyplanet.h",
+            "c:\\users\\14679\\documents\\zzz_fast_ue_project\\mistyplanet(1)\\source\\mistyplanet\\public\\ai\\c_patorpath.h",
+            "c:\\users\\14679\\documents\\zzz_fast_ue_project\\mistyplanet(1)\\intermediate\\build\\win64\\unrealeditor\\inc\\mistyplanet\\uht\\c_patorpath.generated.h",
+            "c:\\program files\\epic games\\ue_5.4\\engine\\source\\runtime\\engine\\classes\\components\\arrowcomponent.h",
+            "c:\\program files\\epic games\\ue_5.4\\engine\\intermediate\\build\\win64\\unrealeditor\\inc\\engine\\uht\\arrowcomponent.generated.h",
+            "c:\\program files\\epic games\\ue_5.4\\engine\\source\\runtime\\engine\\classes\\components\\billboardcomponent.h",
+            "c:\\program files\\epic games\\ue_5.4\\engine\\intermediate\\build\\win64\\unrealeditor\\inc\\engine\\uht\\billboardcomponent.generated.h",
+            "c:\\program files\\epic games\\ue_5.4\\engine\\source\\runtime\\engine\\classes\\components\\splinecomponent.h",
+            "c:\\program files\\epic games\\ue_5.4\\engine\\intermediate\\build\\win64\\unrealeditor\\inc\\engine\\uht\\splinecomponent.generated.h"
+        ],
+        "ImportedModules": [],
+        "ImportedHeaderUnits": []
+    }
+}

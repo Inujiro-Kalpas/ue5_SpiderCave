@@ -1,0 +1,1038 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <None Include="..\..\MistyPlanet.uproject" />
+    <Filter Include="Source">
+      <UniqueIdentifier>{F31BBDD1-B3E8-3BCC-9652-680E16935819}</UniqueIdentifier>
+    </Filter>
+    <None Include="..\..\Source\MistyPlanet.Target.cs">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="..\..\Source\MistyPlanetEditor.Target.cs">
+      <Filter>Source</Filter>
+    </None>
+    <Filter Include="Config">
+      <UniqueIdentifier>{FA535FFB-25E1-3D20-B416-52F9BE21E06E}</UniqueIdentifier>
+    </Filter>
+    <None Include="..\..\Config\DefaultEditor.ini">
+      <Filter>Config</Filter>
+    </None>
+    <None Include="..\..\Config\DefaultEditorPerProjectUserSettings.ini">
+      <Filter>Config</Filter>
+    </None>
+    <None Include="..\..\Config\DefaultEngine.ini">
+      <Filter>Config</Filter>
+    </None>
+    <None Include="..\..\Config\DefaultGame.ini">
+      <Filter>Config</Filter>
+    </None>
+    <None Include="..\..\Config\DefaultGameplayTags.ini">
+      <Filter>Config</Filter>
+    </None>
+    <None Include="..\..\Config\DefaultInput.ini">
+      <Filter>Config</Filter>
+    </None>
+    <None Include="..\..\Config\TripoAPIKey.txt">
+      <Filter>Config</Filter>
+    </None>
+    <Filter Include="Plugins">
+      <UniqueIdentifier>{BB38096A-B391-30DC-A0D4-4F3EA6B44507}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Plugins\glTFRuntime">
+      <UniqueIdentifier>{BACD781F-7FE1-3B6E-B9D6-0DBEA6254A58}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Plugins\glTFRuntime\Source">
+      <UniqueIdentifier>{DCDC00CF-2FED-3840-9A00-E77970710F86}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Plugins\glTFRuntime\Source\glTFRuntimeEditor">
+      <UniqueIdentifier>{96E5E334-12B2-37E7-9B53-810A698FD6A2}</UniqueIdentifier>
+    </Filter>
+    <None Include="..\..\Plugins\glTFRuntime\Source\glTFRuntimeEditor\glTFRuntimeEditor.Build.cs">
+      <Filter>Plugins\glTFRuntime\Source\glTFRuntimeEditor</Filter>
+    </None>
+    <Filter Include="Plugins\glTFRuntime\Source\glTFRuntimeEditor\Private">
+      <UniqueIdentifier>{A37CFEFF-88B6-35A4-9189-19C95841F510}</UniqueIdentifier>
+    </Filter>
+    <ClCompile Include="..\..\Plugins\glTFRuntime\Source\glTFRuntimeEditor\Private\glTFRuntimeEditor.cpp">
+      <Filter>Plugins\glTFRuntime\Source\glTFRuntimeEditor\Private</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Plugins\glTFRuntime\Source\glTFRuntimeEditor\Private\glTFRuntimeEditorDelegates.cpp">
+      <Filter>Plugins\glTFRuntime\Source\glTFRuntimeEditor\Private</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Plugins\glTFRuntime\Source\glTFRuntimeEditor\Private\SkeletalMeshExporterGLTF.cpp">
+      <Filter>Plugins\glTFRuntime\Source\glTFRuntimeEditor\Private</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Plugins\glTFRuntime\Source\glTFRuntimeEditor\Private\SkeletonExporterGLTF.cpp">
+      <Filter>Plugins\glTFRuntime\Source\glTFRuntimeEditor\Private</Filter>
+    </ClCompile>
+    <Filter Include="Plugins\glTFRuntime\Source\glTFRuntimeEditor\Public">
+      <UniqueIdentifier>{8EFFC386-15A6-32DA-99F2-5C267A41B77C}</UniqueIdentifier>
+    </Filter>
+    <ClInclude Include="..\..\Plugins\glTFRuntime\Source\glTFRuntimeEditor\Public\glTFRuntimeEditor.h">
+      <Filter>Plugins\glTFRuntime\Source\glTFRuntimeEditor\Public</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Plugins\glTFRuntime\Source\glTFRuntimeEditor\Public\glTFRuntimeEditorDelegates.h">
+      <Filter>Plugins\glTFRuntime\Source\glTFRuntimeEditor\Public</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Plugins\glTFRuntime\Source\glTFRuntimeEditor\Public\SkeletalMeshExporterGLTF.h">
+      <Filter>Plugins\glTFRuntime\Source\glTFRuntimeEditor\Public</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Plugins\glTFRuntime\Source\glTFRuntimeEditor\Public\SkeletonExporterGLTF.h">
+      <Filter>Plugins\glTFRuntime\Source\glTFRuntimeEditor\Public</Filter>
+    </ClInclude>
+    <None Include="..\..\Plugins\glTFRuntime\glTFRuntime.uplugin">
+      <Filter>Plugins\glTFRuntime</Filter>
+    </None>
+    <Filter Include="Plugins\glTFRuntime\Config">
+      <UniqueIdentifier>{F53547DB-08FE-3427-84F3-A24775A01836}</UniqueIdentifier>
+    </Filter>
+    <None Include="..\..\Plugins\glTFRuntime\Config\FilterPlugin.ini">
+      <Filter>Plugins\glTFRuntime\Config</Filter>
+    </None>
+    <Filter Include="Plugins\glTFRuntime\Resources">
+      <UniqueIdentifier>{455150D5-B5C5-3474-8658-192CB1D844EC}</UniqueIdentifier>
+    </Filter>
+    <None Include="..\..\Plugins\glTFRuntime\Resources\Icon128.png">
+      <Filter>Plugins\glTFRuntime\Resources</Filter>
+    </None>
+    <Filter Include="Plugins\Tripo3D">
+      <UniqueIdentifier>{2F72E275-78A1-3A25-9F18-E032B5700698}</UniqueIdentifier>
+    </Filter>
+    <None Include="..\..\Plugins\Tripo3D\Tripo3D.uplugin">
+      <Filter>Plugins\Tripo3D</Filter>
+    </None>
+    <Filter Include="Plugins\Tripo3D\Resources">
+      <UniqueIdentifier>{F7D8F908-9193-3CC5-AA80-2B189C5D3F22}</UniqueIdentifier>
+    </Filter>
+    <None Include="..\..\Plugins\Tripo3D\Resources\Icon128.png">
+      <Filter>Plugins\Tripo3D\Resources</Filter>
+    </None>
+    <Filter Include="Plugins\glTFRuntime\Source\glTFRuntime">
+      <UniqueIdentifier>{A3A7C914-49B0-3032-99C1-37DBB7A0815D}</UniqueIdentifier>
+    </Filter>
+    <None Include="..\..\Plugins\glTFRuntime\Source\glTFRuntime\glTFRuntime.Build.cs">
+      <Filter>Plugins\glTFRuntime\Source\glTFRuntime</Filter>
+    </None>
+    <Filter Include="Plugins\glTFRuntime\Source\glTFRuntime\Private">
+      <UniqueIdentifier>{A3D1D3F5-9914-331E-9B52-7E4E78B8C062}</UniqueIdentifier>
+    </Filter>
+    <ClCompile Include="..\..\Plugins\glTFRuntime\Source\glTFRuntime\Private\glTFAnimBoneCompressionCodec.cpp">
+      <Filter>Plugins\glTFRuntime\Source\glTFRuntime\Private</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Plugins\glTFRuntime\Source\glTFRuntime\Private\glTFAnimCurveCompressionCodec.cpp">
+      <Filter>Plugins\glTFRuntime\Source\glTFRuntime\Private</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Plugins\glTFRuntime\Source\glTFRuntime\Private\glTFRuntime.cpp">
+      <Filter>Plugins\glTFRuntime\Source\glTFRuntime\Private</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Plugins\glTFRuntime\Source\glTFRuntime\Private\glTFRuntimeAnimationCurve.cpp">
+      <Filter>Plugins\glTFRuntime\Source\glTFRuntime\Private</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Plugins\glTFRuntime\Source\glTFRuntime\Private\glTFRuntimeAsset.cpp">
+      <Filter>Plugins\glTFRuntime\Source\glTFRuntime\Private</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Plugins\glTFRuntime\Source\glTFRuntime\Private\glTFRuntimeAssetActor.cpp">
+      <Filter>Plugins\glTFRuntime\Source\glTFRuntime\Private</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Plugins\glTFRuntime\Source\glTFRuntime\Private\glTFRuntimeAssetActorAsync.cpp">
+      <Filter>Plugins\glTFRuntime\Source\glTFRuntime\Private</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Plugins\glTFRuntime\Source\glTFRuntime\Private\glTFRuntimeAssetUserData.cpp">
+      <Filter>Plugins\glTFRuntime\Source\glTFRuntime\Private</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Plugins\glTFRuntime\Source\glTFRuntime\Private\glTFRuntimeFunctionLibrary.cpp">
+      <Filter>Plugins\glTFRuntime\Source\glTFRuntime\Private</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Plugins\glTFRuntime\Source\glTFRuntime\Private\glTFRuntimeLight.cpp">
+      <Filter>Plugins\glTFRuntime\Source\glTFRuntime\Private</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Plugins\glTFRuntime\Source\glTFRuntime\Private\glTFRuntimeParser.cpp">
+      <Filter>Plugins\glTFRuntime\Source\glTFRuntime\Private</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Plugins\glTFRuntime\Source\glTFRuntime\Private\glTFRuntimeParserAudio.cpp">
+      <Filter>Plugins\glTFRuntime\Source\glTFRuntime\Private</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Plugins\glTFRuntime\Source\glTFRuntime\Private\glTFRuntimeParserCustom.cpp">
+      <Filter>Plugins\glTFRuntime\Source\glTFRuntime\Private</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Plugins\glTFRuntime\Source\glTFRuntime\Private\glTFRuntimeParserMaterials.cpp">
+      <Filter>Plugins\glTFRuntime\Source\glTFRuntime\Private</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Plugins\glTFRuntime\Source\glTFRuntime\Private\glTFRuntimeParserSkeletalMeshes.cpp">
+      <Filter>Plugins\glTFRuntime\Source\glTFRuntime\Private</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Plugins\glTFRuntime\Source\glTFRuntime\Private\glTFRuntimeParserStaticMeshes.cpp">
+      <Filter>Plugins\glTFRuntime\Source\glTFRuntime\Private</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Plugins\glTFRuntime\Source\glTFRuntime\Private\glTFRuntimeSkeletalMeshComponent.cpp">
+      <Filter>Plugins\glTFRuntime\Source\glTFRuntime\Private</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Plugins\glTFRuntime\Source\glTFRuntime\Private\glTFRuntimeSoundWave.cpp">
+      <Filter>Plugins\glTFRuntime\Source\glTFRuntime\Private</Filter>
+    </ClCompile>
+    <Filter Include="Plugins\glTFRuntime\Source\glTFRuntime\Public">
+      <UniqueIdentifier>{337C1BD9-A5E9-3A75-9ADD-9FF6557349AE}</UniqueIdentifier>
+    </Filter>
+    <ClInclude Include="..\..\Plugins\glTFRuntime\Source\glTFRuntime\Public\glTFAnimBoneCompressionCodec.h">
+      <Filter>Plugins\glTFRuntime\Source\glTFRuntime\Public</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Plugins\glTFRuntime\Source\glTFRuntime\Public\glTFAnimCurveCompressionCodec.h">
+      <Filter>Plugins\glTFRuntime\Source\glTFRuntime\Public</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Plugins\glTFRuntime\Source\glTFRuntime\Public\glTFRuntime.h">
+      <Filter>Plugins\glTFRuntime\Source\glTFRuntime\Public</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Plugins\glTFRuntime\Source\glTFRuntime\Public\glTFRuntimeAnimationCurve.h">
+      <Filter>Plugins\glTFRuntime\Source\glTFRuntime\Public</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Plugins\glTFRuntime\Source\glTFRuntime\Public\glTFRuntimeAsset.h">
+      <Filter>Plugins\glTFRuntime\Source\glTFRuntime\Public</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Plugins\glTFRuntime\Source\glTFRuntime\Public\glTFRuntimeAssetActor.h">
+      <Filter>Plugins\glTFRuntime\Source\glTFRuntime\Public</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Plugins\glTFRuntime\Source\glTFRuntime\Public\glTFRuntimeAssetActorAsync.h">
+      <Filter>Plugins\glTFRuntime\Source\glTFRuntime\Public</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Plugins\glTFRuntime\Source\glTFRuntime\Public\glTFRuntimeAssetUserData.h">
+      <Filter>Plugins\glTFRuntime\Source\glTFRuntime\Public</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Plugins\glTFRuntime\Source\glTFRuntime\Public\glTFRuntimeFunctionLibrary.h">
+      <Filter>Plugins\glTFRuntime\Source\glTFRuntime\Public</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Plugins\glTFRuntime\Source\glTFRuntime\Public\glTFRuntimeParser.h">
+      <Filter>Plugins\glTFRuntime\Source\glTFRuntime\Public</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Plugins\glTFRuntime\Source\glTFRuntime\Public\glTFRuntimeSkeletalMeshComponent.h">
+      <Filter>Plugins\glTFRuntime\Source\glTFRuntime\Public</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Plugins\glTFRuntime\Source\glTFRuntime\Public\glTFRuntimeSoundWave.h">
+      <Filter>Plugins\glTFRuntime\Source\glTFRuntime\Public</Filter>
+    </ClInclude>
+    <Filter Include="Plugins\Tripo3D\Source">
+      <UniqueIdentifier>{808FC3DC-4418-31EA-A2DF-10F24BD29D32}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Plugins\Tripo3D\Source\Tripo3D">
+      <UniqueIdentifier>{3D0B8D3E-5A38-3C13-89A2-DD1F392E2587}</UniqueIdentifier>
+    </Filter>
+    <None Include="..\..\Plugins\Tripo3D\Source\Tripo3D\Tripo3D.Build.cs">
+      <Filter>Plugins\Tripo3D\Source\Tripo3D</Filter>
+    </None>
+    <Filter Include="Plugins\Tripo3D\Source\Tripo3D\Private">
+      <UniqueIdentifier>{79DD4429-BF52-302E-A66C-6B0BA8C7C2EE}</UniqueIdentifier>
+    </Filter>
+    <ClCompile Include="..\..\Plugins\Tripo3D\Source\Tripo3D\Private\Tripo3D.cpp">
+      <Filter>Plugins\Tripo3D\Source\Tripo3D\Private</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Plugins\Tripo3D\Source\Tripo3D\Private\Tripo3DBPLibrary.cpp">
+      <Filter>Plugins\Tripo3D\Source\Tripo3D\Private</Filter>
+    </ClCompile>
+    <Filter Include="Plugins\Tripo3D\Source\Tripo3D\Public">
+      <UniqueIdentifier>{A89D2C5A-BA35-3AF4-AA57-D128FB0CF739}</UniqueIdentifier>
+    </Filter>
+    <ClInclude Include="..\..\Plugins\Tripo3D\Source\Tripo3D\Public\Tripo3D.h">
+      <Filter>Plugins\Tripo3D\Source\Tripo3D\Public</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Plugins\Tripo3D\Source\Tripo3D\Public\Tripo3DBPLibrary.h">
+      <Filter>Plugins\Tripo3D\Source\Tripo3D\Public</Filter>
+    </ClInclude>
+    <Filter Include="Plugins\Tripo3D\Source\TripoEditor">
+      <UniqueIdentifier>{A0A819A0-2740-3FDE-9B85-3B4D2381FA5E}</UniqueIdentifier>
+    </Filter>
+    <None Include="..\..\Plugins\Tripo3D\Source\TripoEditor\TripoEditor.Build.cs">
+      <Filter>Plugins\Tripo3D\Source\TripoEditor</Filter>
+    </None>
+    <Filter Include="Plugins\Tripo3D\Source\TripoEditor\Private">
+      <UniqueIdentifier>{FA0D821F-3893-31F7-9FA8-E52F6796A990}</UniqueIdentifier>
+    </Filter>
+    <ClCompile Include="..\..\Plugins\Tripo3D\Source\TripoEditor\Private\TripoBPEditorLibrary.cpp">
+      <Filter>Plugins\Tripo3D\Source\TripoEditor\Private</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Plugins\Tripo3D\Source\TripoEditor\Private\TripoEditor.cpp">
+      <Filter>Plugins\Tripo3D\Source\TripoEditor\Private</Filter>
+    </ClCompile>
+    <Filter Include="Plugins\Tripo3D\Source\TripoEditor\Public">
+      <UniqueIdentifier>{819AF8A4-B2E9-30C0-8953-D2A31F5AD344}</UniqueIdentifier>
+    </Filter>
+    <ClInclude Include="..\..\Plugins\Tripo3D\Source\TripoEditor\Public\TripoBPEditorLibrary.h">
+      <Filter>Plugins\Tripo3D\Source\TripoEditor\Public</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Plugins\Tripo3D\Source\TripoEditor\Public\TripoEditor.h">
+      <Filter>Plugins\Tripo3D\Source\TripoEditor\Public</Filter>
+    </ClInclude>
+    <Filter Include="Plugins\Tripo3D\Source\TripoRuntime">
+      <UniqueIdentifier>{578324A4-8BE8-3952-89AB-540DBEA1CF26}</UniqueIdentifier>
+    </Filter>
+    <None Include="..\..\Plugins\Tripo3D\Source\TripoRuntime\TripoRuntime.Build.cs">
+      <Filter>Plugins\Tripo3D\Source\TripoRuntime</Filter>
+    </None>
+    <Filter Include="Plugins\Tripo3D\Source\TripoRuntime\Private">
+      <UniqueIdentifier>{F8AC5BC9-8BE0-3256-B63D-8F65C9BEADFF}</UniqueIdentifier>
+    </Filter>
+    <ClCompile Include="..\..\Plugins\Tripo3D\Source\TripoRuntime\Private\TripoBPLibrary.cpp">
+      <Filter>Plugins\Tripo3D\Source\TripoRuntime\Private</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Plugins\Tripo3D\Source\TripoRuntime\Private\TripoRuntime.cpp">
+      <Filter>Plugins\Tripo3D\Source\TripoRuntime\Private</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Plugins\Tripo3D\Source\TripoRuntime\Private\TripoVersion.cpp">
+      <Filter>Plugins\Tripo3D\Source\TripoRuntime\Private</Filter>
+    </ClCompile>
+    <Filter Include="Plugins\Tripo3D\Source\TripoRuntime\Public">
+      <UniqueIdentifier>{EC1C4CA4-5BDE-35E4-8A31-3E56C45D2A4B}</UniqueIdentifier>
+    </Filter>
+    <ClInclude Include="..\..\Plugins\Tripo3D\Source\TripoRuntime\Public\TripoBPLibrary.h">
+      <Filter>Plugins\Tripo3D\Source\TripoRuntime\Public</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Plugins\Tripo3D\Source\TripoRuntime\Public\TripoRuntime.h">
+      <Filter>Plugins\Tripo3D\Source\TripoRuntime\Public</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Plugins\Tripo3D\Source\TripoRuntime\Public\TripoVersion.h">
+      <Filter>Plugins\Tripo3D\Source\TripoRuntime\Public</Filter>
+    </ClInclude>
+    <Filter Include="Source\MistyPlanet">
+      <UniqueIdentifier>{36EDC85C-C196-3469-A481-828B93069ABA}</UniqueIdentifier>
+    </Filter>
+    <None Include="..\..\Source\MistyPlanet\MistyPlanet.Build.cs">
+      <Filter>Source\MistyPlanet</Filter>
+    </None>
+    <ClCompile Include="..\..\Source\MistyPlanet\MistyPlanet.cpp">
+      <Filter>Source\MistyPlanet</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\MistyPlanet\MistyPlanet.h">
+      <Filter>Source\MistyPlanet</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\MistyPlanet\MistyPlanetCharacter.cpp">
+      <Filter>Source\MistyPlanet</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\MistyPlanet\MistyPlanetCharacter.h">
+      <Filter>Source\MistyPlanet</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\MistyPlanet\MistyPlanetGameMode.cpp">
+      <Filter>Source\MistyPlanet</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\MistyPlanet\MistyPlanetGameMode.h">
+      <Filter>Source\MistyPlanet</Filter>
+    </ClInclude>
+    <Filter Include="Source\MistyPlanet\Private">
+      <UniqueIdentifier>{E19CCEE0-C791-3CB9-A102-C6E8396460F7}</UniqueIdentifier>
+    </Filter>
+    <ClCompile Include="..\..\Source\MistyPlanet\Private\Gun.cpp">
+      <Filter>Source\MistyPlanet\Private</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\MistyPlanet\Private\MPAssetManager.cpp">
+      <Filter>Source\MistyPlanet\Private</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\MistyPlanet\Private\MyActor.cpp">
+      <Filter>Source\MistyPlanet\Private</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\MistyPlanet\Private\MyPawn.cpp">
+      <Filter>Source\MistyPlanet\Private</Filter>
+    </ClCompile>
+    <Filter Include="Source\MistyPlanet\Private\AI">
+      <UniqueIdentifier>{8873B318-F6C6-3F63-AD4E-3E239580A0AA}</UniqueIdentifier>
+    </Filter>
+    <ClCompile Include="..\..\Source\MistyPlanet\Private\AI\C_AICharacter_Delete.cpp">
+      <Filter>Source\MistyPlanet\Private\AI</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\MistyPlanet\Private\AI\C_AIController_Delete.cpp">
+      <Filter>Source\MistyPlanet\Private\AI</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\MistyPlanet\Private\AI\C_BFL_Tripo.cpp">
+      <Filter>Source\MistyPlanet\Private\AI</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\MistyPlanet\Private\AI\C_BTSCheckAttackRange_Delete.cpp">
+      <Filter>Source\MistyPlanet\Private\AI</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\MistyPlanet\Private\AI\C_BTS_PlayerlocationIfSeen.cpp">
+      <Filter>Source\MistyPlanet\Private\AI</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\MistyPlanet\Private\AI\C_BTS_TargetLocation.cpp">
+      <Filter>Source\MistyPlanet\Private\AI</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\MistyPlanet\Private\AI\C_BTTaskRangedAttack_Delete.cpp">
+      <Filter>Source\MistyPlanet\Private\AI</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\MistyPlanet\Private\AI\C_BTT_ClearBlackBoardValue.cpp">
+      <Filter>Source\MistyPlanet\Private\AI</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\MistyPlanet\Private\AI\C_BTT_SetPatrolPoint.cpp">
+      <Filter>Source\MistyPlanet\Private\AI</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\MistyPlanet\Private\AI\C_EnemyAIController.cpp">
+      <Filter>Source\MistyPlanet\Private\AI</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\MistyPlanet\Private\AI\C_EnemySpawner.cpp">
+      <Filter>Source\MistyPlanet\Private\AI</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\MistyPlanet\Private\AI\C_EnemySpawnTimer.cpp">
+      <Filter>Source\MistyPlanet\Private\AI</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\MistyPlanet\Private\AI\C_PatorPath.cpp">
+      <Filter>Source\MistyPlanet\Private\AI</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\MistyPlanet\Private\AI\C_Venom.cpp">
+      <Filter>Source\MistyPlanet\Private\AI</Filter>
+    </ClCompile>
+    <Filter Include="Source\MistyPlanet\Private\Characters">
+      <UniqueIdentifier>{F483D420-2F69-34DB-904A-5C2F9A08CBA5}</UniqueIdentifier>
+    </Filter>
+    <ClCompile Include="..\..\Source\MistyPlanet\Private\Characters\C_Character.cpp">
+      <Filter>Source\MistyPlanet\Private\Characters</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\MistyPlanet\Private\Characters\C_CharacterBase.cpp">
+      <Filter>Source\MistyPlanet\Private\Characters</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\MistyPlanet\Private\Characters\C_EnemyBase.cpp">
+      <Filter>Source\MistyPlanet\Private\Characters</Filter>
+    </ClCompile>
+    <Filter Include="Source\MistyPlanet\Private\Characters\Abilities">
+      <UniqueIdentifier>{3F4D978F-AD2F-3E3B-9082-5B6584BC386C}</UniqueIdentifier>
+    </Filter>
+    <ClCompile Include="..\..\Source\MistyPlanet\Private\Characters\Abilities\CGA_FullSalvo.cpp">
+      <Filter>Source\MistyPlanet\Private\Characters\Abilities</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\MistyPlanet\Private\Characters\Abilities\CGA_JetPack.cpp">
+      <Filter>Source\MistyPlanet\Private\Characters\Abilities</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\MistyPlanet\Private\Characters\Abilities\CharacterAbilitySystemComponent.cpp">
+      <Filter>Source\MistyPlanet\Private\Characters\Abilities</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\MistyPlanet\Private\Characters\Abilities\CharacterGameplayAbility.cpp">
+      <Filter>Source\MistyPlanet\Private\Characters\Abilities</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\MistyPlanet\Private\Characters\Abilities\TickAbilityTask.cpp">
+      <Filter>Source\MistyPlanet\Private\Characters\Abilities</Filter>
+    </ClCompile>
+    <Filter Include="Source\MistyPlanet\Private\Characters\Abilities\Attribute">
+      <UniqueIdentifier>{530F26FF-0DF4-3B44-9AB3-3E1093C24088}</UniqueIdentifier>
+    </Filter>
+    <ClCompile Include="..\..\Source\MistyPlanet\Private\Characters\Abilities\Attribute\CharacterAttributeSetBase.cpp">
+      <Filter>Source\MistyPlanet\Private\Characters\Abilities\Attribute</Filter>
+    </ClCompile>
+    <Filter Include="Source\MistyPlanet\Private\Characters\Abilities\ModMagCalcu">
+      <UniqueIdentifier>{8F926C08-6CFA-396A-A764-622AA136A02B}</UniqueIdentifier>
+    </Filter>
+    <ClCompile Include="..\..\Source\MistyPlanet\Private\Characters\Abilities\ModMagCalcu\MMC_BaseAttack.cpp">
+      <Filter>Source\MistyPlanet\Private\Characters\Abilities\ModMagCalcu</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\MistyPlanet\Private\Characters\Abilities\ModMagCalcu\MMC_BaseHealth.cpp">
+      <Filter>Source\MistyPlanet\Private\Characters\Abilities\ModMagCalcu</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\MistyPlanet\Private\Characters\Abilities\ModMagCalcu\MMC_ExpCal.cpp">
+      <Filter>Source\MistyPlanet\Private\Characters\Abilities\ModMagCalcu</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\MistyPlanet\Private\Characters\Abilities\ModMagCalcu\MMC_FullSalvoRecvy.cpp">
+      <Filter>Source\MistyPlanet\Private\Characters\Abilities\ModMagCalcu</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\MistyPlanet\Private\Characters\Abilities\ModMagCalcu\MMC_NatuHealthRecvy.cpp">
+      <Filter>Source\MistyPlanet\Private\Characters\Abilities\ModMagCalcu</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\MistyPlanet\Private\Characters\Abilities\ModMagCalcu\MMC_PmnShieldRcv.cpp">
+      <Filter>Source\MistyPlanet\Private\Characters\Abilities\ModMagCalcu</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\MistyPlanet\Private\Characters\Abilities\ModMagCalcu\MMC_RequiredExp.cpp">
+      <Filter>Source\MistyPlanet\Private\Characters\Abilities\ModMagCalcu</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\MistyPlanet\Private\Characters\Abilities\ModMagCalcu\MMC_WalkSpeed.cpp">
+      <Filter>Source\MistyPlanet\Private\Characters\Abilities\ModMagCalcu</Filter>
+    </ClCompile>
+    <Filter Include="Source\MistyPlanet\Private\Classes">
+      <UniqueIdentifier>{33E87090-443D-3B96-961D-3F640E7768FA}</UniqueIdentifier>
+    </Filter>
+    <ClCompile Include="..\..\Source\MistyPlanet\Private\Classes\C_BuffBase.cpp">
+      <Filter>Source\MistyPlanet\Private\Classes</Filter>
+    </ClCompile>
+    <Filter Include="Source\MistyPlanet\Private\Controllers">
+      <UniqueIdentifier>{A4332114-A0F4-31DF-8FEC-81E69588C524}</UniqueIdentifier>
+    </Filter>
+    <ClCompile Include="..\..\Source\MistyPlanet\Private\Controllers\C_GameModeBase.cpp">
+      <Filter>Source\MistyPlanet\Private\Controllers</Filter>
+    </ClCompile>
+    <Filter Include="Source\MistyPlanet\Private\Elements">
+      <UniqueIdentifier>{5C3C34FA-2AB2-3E75-B3D7-1558B8A53F8F}</UniqueIdentifier>
+    </Filter>
+    <ClCompile Include="..\..\Source\MistyPlanet\Private\Elements\C_MPProjectile.cpp">
+      <Filter>Source\MistyPlanet\Private\Elements</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\MistyPlanet\Private\Elements\C_MPProjectile.h">
+      <Filter>Source\MistyPlanet\Private\Elements</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\MistyPlanet\Private\Elements\C_TestProjectile.cpp">
+      <Filter>Source\MistyPlanet\Private\Elements</Filter>
+    </ClCompile>
+    <Filter Include="Source\MistyPlanet\Private\Input">
+      <UniqueIdentifier>{C86CB29C-3A29-32D5-9652-1A18AA6B55A1}</UniqueIdentifier>
+    </Filter>
+    <ClCompile Include="..\..\Source\MistyPlanet\Private\Input\MPInputComponent.cpp">
+      <Filter>Source\MistyPlanet\Private\Input</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\MistyPlanet\Private\Input\MPInputConfig.cpp">
+      <Filter>Source\MistyPlanet\Private\Input</Filter>
+    </ClCompile>
+    <Filter Include="Source\MistyPlanet\Private\Interfaces">
+      <UniqueIdentifier>{40F3DE79-7404-3B2F-8E0E-526DEF47FB52}</UniqueIdentifier>
+    </Filter>
+    <ClCompile Include="..\..\Source\MistyPlanet\Private\Interfaces\C_ButtonInteractInterface.cpp">
+      <Filter>Source\MistyPlanet\Private\Interfaces</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\MistyPlanet\Private\Interfaces\C_TouchInteractInterface.cpp">
+      <Filter>Source\MistyPlanet\Private\Interfaces</Filter>
+    </ClCompile>
+    <Filter Include="Source\MistyPlanet\Private\Items">
+      <UniqueIdentifier>{1F4395EF-6A45-34D5-ADF7-136DEFCDC9E2}</UniqueIdentifier>
+    </Filter>
+    <ClCompile Include="..\..\Source\MistyPlanet\Private\Items\C_ChestBase.cpp">
+      <Filter>Source\MistyPlanet\Private\Items</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\MistyPlanet\Private\Items\C_MPGEExecutionCalculation.cpp">
+      <Filter>Source\MistyPlanet\Private\Items</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\MistyPlanet\Private\Items\C_SupplyStore.cpp">
+      <Filter>Source\MistyPlanet\Private\Items</Filter>
+    </ClCompile>
+    <Filter Include="Source\MistyPlanet\Private\Kits">
+      <UniqueIdentifier>{B2D22534-52EB-3025-A5FA-2C0AE5E7F822}</UniqueIdentifier>
+    </Filter>
+    <ClCompile Include="..\..\Source\MistyPlanet\Private\Kits\C_AttributeComp.cpp">
+      <Filter>Source\MistyPlanet\Private\Kits</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\MistyPlanet\Private\Kits\C_BuffBaseComp.cpp">
+      <Filter>Source\MistyPlanet\Private\Kits</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\MistyPlanet\Private\Kits\C_GearBase.cpp">
+      <Filter>Source\MistyPlanet\Private\Kits</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\MistyPlanet\Private\Kits\C_GearBaseComp.cpp">
+      <Filter>Source\MistyPlanet\Private\Kits</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\MistyPlanet\Private\Kits\C_InteractionComp.cpp">
+      <Filter>Source\MistyPlanet\Private\Kits</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\MistyPlanet\Private\Kits\C_PlayerState.cpp">
+      <Filter>Source\MistyPlanet\Private\Kits</Filter>
+    </ClCompile>
+    <Filter Include="Source\MistyPlanet\Private\Kits\Buffs">
+      <UniqueIdentifier>{765B196F-239C-3508-B0BA-6799B79BCDC5}</UniqueIdentifier>
+    </Filter>
+    <ClCompile Include="..\..\Source\MistyPlanet\Private\Kits\Buffs\C_BC_TestGear_1.cpp">
+      <Filter>Source\MistyPlanet\Private\Kits\Buffs</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\MistyPlanet\Private\Kits\Buffs\C_BC_TestGear_2.cpp">
+      <Filter>Source\MistyPlanet\Private\Kits\Buffs</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\MistyPlanet\Private\Kits\Buffs\C_BC_TestGear_3.cpp">
+      <Filter>Source\MistyPlanet\Private\Kits\Buffs</Filter>
+    </ClCompile>
+    <Filter Include="Source\MistyPlanet\Private\PCG">
+      <UniqueIdentifier>{2778DD78-4327-3667-B1A5-31AA2672BE26}</UniqueIdentifier>
+    </Filter>
+    <ClCompile Include="..\..\Source\MistyPlanet\Private\PCG\C_RandomMap.cpp">
+      <Filter>Source\MistyPlanet\Private\PCG</Filter>
+    </ClCompile>
+    <Filter Include="Source\MistyPlanet\Private\Player">
+      <UniqueIdentifier>{26F53CBA-C861-3131-8485-8C64B911D300}</UniqueIdentifier>
+    </Filter>
+    <ClCompile Include="..\..\Source\MistyPlanet\Private\Player\CharacterGI.cpp">
+      <Filter>Source\MistyPlanet\Private\Player</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\MistyPlanet\Private\Player\C_PlayerHunter.cpp">
+      <Filter>Source\MistyPlanet\Private\Player</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\MistyPlanet\Private\Player\MPPlayerController.cpp">
+      <Filter>Source\MistyPlanet\Private\Player</Filter>
+    </ClCompile>
+    <None Include="..\..\Source\MistyPlanet\Private\Player\README_TrinketSystem.md">
+      <Filter>Source\MistyPlanet\Private\Player</Filter>
+    </None>
+    <ClCompile Include="..\..\Source\MistyPlanet\Private\Player\TestPlayer.cpp">
+      <Filter>Source\MistyPlanet\Private\Player</Filter>
+    </ClCompile>
+    <Filter Include="Source\MistyPlanet\Private\Player\Projectile">
+      <UniqueIdentifier>{DDCF5E58-320F-3B17-BFC6-9919C1566EEE}</UniqueIdentifier>
+    </Filter>
+    <ClCompile Include="..\..\Source\MistyPlanet\Private\Player\Projectile\DelayProjectile.cpp">
+      <Filter>Source\MistyPlanet\Private\Player\Projectile</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\MistyPlanet\Private\Player\Projectile\InstantProjectile.cpp">
+      <Filter>Source\MistyPlanet\Private\Player\Projectile</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\MistyPlanet\Private\Player\Projectile\PlaceableProjectile.cpp">
+      <Filter>Source\MistyPlanet\Private\Player\Projectile</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\MistyPlanet\Private\Player\Projectile\ProjectileBase.cpp">
+      <Filter>Source\MistyPlanet\Private\Player\Projectile</Filter>
+    </ClCompile>
+    <Filter Include="Source\MistyPlanet\Private\Player\Weapon">
+      <UniqueIdentifier>{7D968B76-4602-362B-901B-787C1C1BCB94}</UniqueIdentifier>
+    </Filter>
+    <ClCompile Include="..\..\Source\MistyPlanet\Private\Player\Weapon\AreaItem.cpp">
+      <Filter>Source\MistyPlanet\Private\Player\Weapon</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\MistyPlanet\Private\Player\Weapon\AreaProjectile.cpp">
+      <Filter>Source\MistyPlanet\Private\Player\Weapon</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\MistyPlanet\Private\Player\Weapon\BuffProjectile.cpp">
+      <Filter>Source\MistyPlanet\Private\Player\Weapon</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\MistyPlanet\Private\Player\Weapon\ConeProjectile.cpp">
+      <Filter>Source\MistyPlanet\Private\Player\Weapon</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\MistyPlanet\Private\Player\Weapon\FloatingOrb.cpp">
+      <Filter>Source\MistyPlanet\Private\Player\Weapon</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\MistyPlanet\Private\Player\Weapon\Grenade.cpp">
+      <Filter>Source\MistyPlanet\Private\Player\Weapon</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\MistyPlanet\Private\Player\Weapon\GrenadeSkill.cpp">
+      <Filter>Source\MistyPlanet\Private\Player\Weapon</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\MistyPlanet\Private\Player\Weapon\Laser.cpp">
+      <Filter>Source\MistyPlanet\Private\Player\Weapon</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\MistyPlanet\Private\Player\Weapon\LaserProjectile.cpp">
+      <Filter>Source\MistyPlanet\Private\Player\Weapon</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\MistyPlanet\Private\Player\Weapon\LauncherDataTable.cpp">
+      <Filter>Source\MistyPlanet\Private\Player\Weapon</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\MistyPlanet\Private\Player\Weapon\LightningGeneratorProjectile.cpp">
+      <Filter>Source\MistyPlanet\Private\Player\Weapon</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\MistyPlanet\Private\Player\Weapon\MyProjectileSystem.cpp">
+      <Filter>Source\MistyPlanet\Private\Player\Weapon</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\MistyPlanet\Private\Player\Weapon\RotatingSphere.cpp">
+      <Filter>Source\MistyPlanet\Private\Player\Weapon</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\MistyPlanet\Private\Player\Weapon\ShieldAndShockWaves.cpp">
+      <Filter>Source\MistyPlanet\Private\Player\Weapon</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\MistyPlanet\Private\Player\Weapon\ShieldProjectile.cpp">
+      <Filter>Source\MistyPlanet\Private\Player\Weapon</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\MistyPlanet\Private\Player\Weapon\ShieldProjectileToOther.cpp">
+      <Filter>Source\MistyPlanet\Private\Player\Weapon</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\MistyPlanet\Private\Player\Weapon\ShieldToOther.cpp">
+      <Filter>Source\MistyPlanet\Private\Player\Weapon</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\MistyPlanet\Private\Player\Weapon\SpiralProjectile.cpp">
+      <Filter>Source\MistyPlanet\Private\Player\Weapon</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\MistyPlanet\Private\Player\Weapon\SpiralProjectileLauncher.cpp">
+      <Filter>Source\MistyPlanet\Private\Player\Weapon</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\MistyPlanet\Private\Player\Weapon\SpiralProjectileNew.cpp">
+      <Filter>Source\MistyPlanet\Private\Player\Weapon</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\MistyPlanet\Private\Player\Weapon\TeleporterProjectile.cpp">
+      <Filter>Source\MistyPlanet\Private\Player\Weapon</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\MistyPlanet\Private\Player\Weapon\TeleportPoint.cpp">
+      <Filter>Source\MistyPlanet\Private\Player\Weapon</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\MistyPlanet\Private\Player\Weapon\ThreeProjectile.cpp">
+      <Filter>Source\MistyPlanet\Private\Player\Weapon</Filter>
+    </ClCompile>
+    <Filter Include="Source\MistyPlanet\Private\TeachLevel">
+      <UniqueIdentifier>{9B0867D5-AB8F-3108-96EF-890BF261CEF2}</UniqueIdentifier>
+    </Filter>
+    <ClCompile Include="..\..\Source\MistyPlanet\Private\TeachLevel\RoomTwoMechanism.cpp">
+      <Filter>Source\MistyPlanet\Private\TeachLevel</Filter>
+    </ClCompile>
+    <Filter Include="Source\MistyPlanet\Private\UI">
+      <UniqueIdentifier>{62DC2ED3-F030-38FF-8E02-158EDDECF2DB}</UniqueIdentifier>
+    </Filter>
+    <ClCompile Include="..\..\Source\MistyPlanet\Private\UI\UIManager.cpp">
+      <Filter>Source\MistyPlanet\Private\UI</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\MistyPlanet\Private\UI\WBP_CombatUI.cpp">
+      <Filter>Source\MistyPlanet\Private\UI</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\MistyPlanet\Private\UI\WBP_TaskEntry.cpp">
+      <Filter>Source\MistyPlanet\Private\UI</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\MistyPlanet\Private\UI\WBP_TaskUI.cpp">
+      <Filter>Source\MistyPlanet\Private\UI</Filter>
+    </ClCompile>
+    <Filter Include="Source\MistyPlanet\Public">
+      <UniqueIdentifier>{53ADF139-A010-3521-ADF4-DABFC07A5503}</UniqueIdentifier>
+    </Filter>
+    <ClInclude Include="..\..\Source\MistyPlanet\Public\Gun.h">
+      <Filter>Source\MistyPlanet\Public</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\MistyPlanet\Public\MPAssetManager.h">
+      <Filter>Source\MistyPlanet\Public</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\MistyPlanet\Public\MyActor.h">
+      <Filter>Source\MistyPlanet\Public</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\MistyPlanet\Public\MyPawn.h">
+      <Filter>Source\MistyPlanet\Public</Filter>
+    </ClInclude>
+    <Filter Include="Source\MistyPlanet\Public\AI">
+      <UniqueIdentifier>{5BE6A775-1EF4-3438-A423-1D1553E9AAC2}</UniqueIdentifier>
+    </Filter>
+    <ClInclude Include="..\..\Source\MistyPlanet\Public\AI\C_AICharacter_Delete.h">
+      <Filter>Source\MistyPlanet\Public\AI</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\MistyPlanet\Public\AI\C_AIController_Delete.h">
+      <Filter>Source\MistyPlanet\Public\AI</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\MistyPlanet\Public\AI\C_BFL_Tripo.h">
+      <Filter>Source\MistyPlanet\Public\AI</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\MistyPlanet\Public\AI\C_BTSCheckAttackRange_Delete.h">
+      <Filter>Source\MistyPlanet\Public\AI</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\MistyPlanet\Public\AI\C_BTS_PlayerlocationIfSeen.h">
+      <Filter>Source\MistyPlanet\Public\AI</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\MistyPlanet\Public\AI\C_BTS_TargetLocation.h">
+      <Filter>Source\MistyPlanet\Public\AI</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\MistyPlanet\Public\AI\C_BTTaskRangedAttack_Delete.h">
+      <Filter>Source\MistyPlanet\Public\AI</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\MistyPlanet\Public\AI\C_BTT_ClearBlackBoardValue.h">
+      <Filter>Source\MistyPlanet\Public\AI</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\MistyPlanet\Public\AI\C_BTT_SetPatrolPoint.h">
+      <Filter>Source\MistyPlanet\Public\AI</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\MistyPlanet\Public\AI\C_EnemyAIController.h">
+      <Filter>Source\MistyPlanet\Public\AI</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\MistyPlanet\Public\AI\C_EnemySpawner.h">
+      <Filter>Source\MistyPlanet\Public\AI</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\MistyPlanet\Public\AI\C_EnemySpawnTimer.h">
+      <Filter>Source\MistyPlanet\Public\AI</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\MistyPlanet\Public\AI\C_PatorPath.h">
+      <Filter>Source\MistyPlanet\Public\AI</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\MistyPlanet\Public\AI\C_Venom.h">
+      <Filter>Source\MistyPlanet\Public\AI</Filter>
+    </ClInclude>
+    <Filter Include="Source\MistyPlanet\Public\Characters">
+      <UniqueIdentifier>{BA51AD46-D34B-3E42-A783-77882DD1FA9C}</UniqueIdentifier>
+    </Filter>
+    <ClInclude Include="..\..\Source\MistyPlanet\Public\Characters\C_Character.h">
+      <Filter>Source\MistyPlanet\Public\Characters</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\MistyPlanet\Public\Characters\C_CharacterBase.h">
+      <Filter>Source\MistyPlanet\Public\Characters</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\MistyPlanet\Public\Characters\C_EnemyBase.h">
+      <Filter>Source\MistyPlanet\Public\Characters</Filter>
+    </ClInclude>
+    <Filter Include="Source\MistyPlanet\Public\Characters\Abilities">
+      <UniqueIdentifier>{D7071B97-67D1-3D69-83A9-6293ABD86F94}</UniqueIdentifier>
+    </Filter>
+    <ClInclude Include="..\..\Source\MistyPlanet\Public\Characters\Abilities\CGA_FullSalvo.h">
+      <Filter>Source\MistyPlanet\Public\Characters\Abilities</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\MistyPlanet\Public\Characters\Abilities\CGA_JetPack.h">
+      <Filter>Source\MistyPlanet\Public\Characters\Abilities</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\MistyPlanet\Public\Characters\Abilities\CharacterAbilitySystemComponent.h">
+      <Filter>Source\MistyPlanet\Public\Characters\Abilities</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\MistyPlanet\Public\Characters\Abilities\CharacterGameplayAbility.h">
+      <Filter>Source\MistyPlanet\Public\Characters\Abilities</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\MistyPlanet\Public\Characters\Abilities\TickAbilityTask.h">
+      <Filter>Source\MistyPlanet\Public\Characters\Abilities</Filter>
+    </ClInclude>
+    <Filter Include="Source\MistyPlanet\Public\Characters\Abilities\Attribute">
+      <UniqueIdentifier>{85E8CFC9-69B9-3E60-A208-31D1DB2CD522}</UniqueIdentifier>
+    </Filter>
+    <ClInclude Include="..\..\Source\MistyPlanet\Public\Characters\Abilities\Attribute\CharacterAttributeSetBase.h">
+      <Filter>Source\MistyPlanet\Public\Characters\Abilities\Attribute</Filter>
+    </ClInclude>
+    <Filter Include="Source\MistyPlanet\Public\Characters\Abilities\ModMagCalcu">
+      <UniqueIdentifier>{15F43A62-CBEB-3A9C-A9CA-533161BEFEA8}</UniqueIdentifier>
+    </Filter>
+    <ClInclude Include="..\..\Source\MistyPlanet\Public\Characters\Abilities\ModMagCalcu\MMC_BaseAttack.h">
+      <Filter>Source\MistyPlanet\Public\Characters\Abilities\ModMagCalcu</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\MistyPlanet\Public\Characters\Abilities\ModMagCalcu\MMC_BaseHealth.h">
+      <Filter>Source\MistyPlanet\Public\Characters\Abilities\ModMagCalcu</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\MistyPlanet\Public\Characters\Abilities\ModMagCalcu\MMC_ExpCal.h">
+      <Filter>Source\MistyPlanet\Public\Characters\Abilities\ModMagCalcu</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\MistyPlanet\Public\Characters\Abilities\ModMagCalcu\MMC_FullSalvoRecvy.h">
+      <Filter>Source\MistyPlanet\Public\Characters\Abilities\ModMagCalcu</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\MistyPlanet\Public\Characters\Abilities\ModMagCalcu\MMC_NatuHealthRecvy.h">
+      <Filter>Source\MistyPlanet\Public\Characters\Abilities\ModMagCalcu</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\MistyPlanet\Public\Characters\Abilities\ModMagCalcu\MMC_PmnShieldRcv.h">
+      <Filter>Source\MistyPlanet\Public\Characters\Abilities\ModMagCalcu</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\MistyPlanet\Public\Characters\Abilities\ModMagCalcu\MMC_RequiredExp.h">
+      <Filter>Source\MistyPlanet\Public\Characters\Abilities\ModMagCalcu</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\MistyPlanet\Public\Characters\Abilities\ModMagCalcu\MMC_WalkSpeed.h">
+      <Filter>Source\MistyPlanet\Public\Characters\Abilities\ModMagCalcu</Filter>
+    </ClInclude>
+    <Filter Include="Source\MistyPlanet\Public\Classes">
+      <UniqueIdentifier>{0E6CB87C-14AF-39B1-A264-61B199FC6379}</UniqueIdentifier>
+    </Filter>
+    <ClInclude Include="..\..\Source\MistyPlanet\Public\Classes\C_BuffBase.h">
+      <Filter>Source\MistyPlanet\Public\Classes</Filter>
+    </ClInclude>
+    <Filter Include="Source\MistyPlanet\Public\Controllers">
+      <UniqueIdentifier>{79EFFE7E-D599-38A0-B486-E4A614AD8400}</UniqueIdentifier>
+    </Filter>
+    <ClInclude Include="..\..\Source\MistyPlanet\Public\Controllers\C_GameModeBase.h">
+      <Filter>Source\MistyPlanet\Public\Controllers</Filter>
+    </ClInclude>
+    <Filter Include="Source\MistyPlanet\Public\Elements">
+      <UniqueIdentifier>{8052D789-437B-3C18-998F-E04B8C499561}</UniqueIdentifier>
+    </Filter>
+    <ClInclude Include="..\..\Source\MistyPlanet\Public\Elements\C_TestProjectile.h">
+      <Filter>Source\MistyPlanet\Public\Elements</Filter>
+    </ClInclude>
+    <Filter Include="Source\MistyPlanet\Public\Input">
+      <UniqueIdentifier>{08EC4446-40B6-3180-80BF-7167947DFD04}</UniqueIdentifier>
+    </Filter>
+    <ClInclude Include="..\..\Source\MistyPlanet\Public\Input\MPInputComponent.h">
+      <Filter>Source\MistyPlanet\Public\Input</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\MistyPlanet\Public\Input\MPInputConfig.h">
+      <Filter>Source\MistyPlanet\Public\Input</Filter>
+    </ClInclude>
+    <Filter Include="Source\MistyPlanet\Public\Interfaces">
+      <UniqueIdentifier>{C8D5F766-3BFC-3E72-9B45-59FC6ACABA94}</UniqueIdentifier>
+    </Filter>
+    <ClInclude Include="..\..\Source\MistyPlanet\Public\Interfaces\C_ButtonInteractInterface.h">
+      <Filter>Source\MistyPlanet\Public\Interfaces</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\MistyPlanet\Public\Interfaces\C_TouchInteractInterface.h">
+      <Filter>Source\MistyPlanet\Public\Interfaces</Filter>
+    </ClInclude>
+    <Filter Include="Source\MistyPlanet\Public\Items">
+      <UniqueIdentifier>{DBFA96AD-3C56-3439-934A-5D8B31FD4775}</UniqueIdentifier>
+    </Filter>
+    <ClInclude Include="..\..\Source\MistyPlanet\Public\Items\C_ChestBase.h">
+      <Filter>Source\MistyPlanet\Public\Items</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\MistyPlanet\Public\Items\C_MPGEExecutionCalculation.h">
+      <Filter>Source\MistyPlanet\Public\Items</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\MistyPlanet\Public\Items\C_SupplyStore.h">
+      <Filter>Source\MistyPlanet\Public\Items</Filter>
+    </ClInclude>
+    <Filter Include="Source\MistyPlanet\Public\Kits">
+      <UniqueIdentifier>{7447C5D4-7735-30D9-9D7A-B00FFF48694E}</UniqueIdentifier>
+    </Filter>
+    <ClInclude Include="..\..\Source\MistyPlanet\Public\Kits\C_AttributeComp.h">
+      <Filter>Source\MistyPlanet\Public\Kits</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\MistyPlanet\Public\Kits\C_BuffBaseComp.h">
+      <Filter>Source\MistyPlanet\Public\Kits</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\MistyPlanet\Public\Kits\C_GearBase.h">
+      <Filter>Source\MistyPlanet\Public\Kits</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\MistyPlanet\Public\Kits\C_GearBaseComp.h">
+      <Filter>Source\MistyPlanet\Public\Kits</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\MistyPlanet\Public\Kits\C_InteractionComp.h">
+      <Filter>Source\MistyPlanet\Public\Kits</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\MistyPlanet\Public\Kits\C_PlayerState.h">
+      <Filter>Source\MistyPlanet\Public\Kits</Filter>
+    </ClInclude>
+    <Filter Include="Source\MistyPlanet\Public\Kits\Buffs">
+      <UniqueIdentifier>{9EDBB721-B25D-3C5E-8D86-E3F7ADCEE204}</UniqueIdentifier>
+    </Filter>
+    <ClInclude Include="..\..\Source\MistyPlanet\Public\Kits\Buffs\C_BC_TestGear_1.h">
+      <Filter>Source\MistyPlanet\Public\Kits\Buffs</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\MistyPlanet\Public\Kits\Buffs\C_BC_TestGear_2.h">
+      <Filter>Source\MistyPlanet\Public\Kits\Buffs</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\MistyPlanet\Public\Kits\Buffs\C_BC_TestGear_3.h">
+      <Filter>Source\MistyPlanet\Public\Kits\Buffs</Filter>
+    </ClInclude>
+    <Filter Include="Source\MistyPlanet\Public\PCG">
+      <UniqueIdentifier>{34823CA3-1ED3-3B49-8173-603F3842EF4C}</UniqueIdentifier>
+    </Filter>
+    <ClInclude Include="..\..\Source\MistyPlanet\Public\PCG\C_RandomMap.h">
+      <Filter>Source\MistyPlanet\Public\PCG</Filter>
+    </ClInclude>
+    <Filter Include="Source\MistyPlanet\Public\Player">
+      <UniqueIdentifier>{6F6D2D23-B5DB-39BF-B651-2F383534280A}</UniqueIdentifier>
+    </Filter>
+    <ClInclude Include="..\..\Source\MistyPlanet\Public\Player\CharacterGI.h">
+      <Filter>Source\MistyPlanet\Public\Player</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\MistyPlanet\Public\Player\C_PlayerHunter.h">
+      <Filter>Source\MistyPlanet\Public\Player</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\MistyPlanet\Public\Player\MPPlayerController.h">
+      <Filter>Source\MistyPlanet\Public\Player</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\MistyPlanet\Public\Player\TestPlayer.h">
+      <Filter>Source\MistyPlanet\Public\Player</Filter>
+    </ClInclude>
+    <Filter Include="Source\MistyPlanet\Public\Player\Component">
+      <UniqueIdentifier>{902C7763-07EB-3977-9AA0-54B6CB074D3E}</UniqueIdentifier>
+    </Filter>
+    <ClCompile Include="..\..\Source\MistyPlanet\Public\Player\Component\CombatComponent.cpp">
+      <Filter>Source\MistyPlanet\Public\Player\Component</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\MistyPlanet\Public\Player\Component\CombatComponent.h">
+      <Filter>Source\MistyPlanet\Public\Player\Component</Filter>
+    </ClInclude>
+    <Filter Include="Source\MistyPlanet\Public\Player\Projectile">
+      <UniqueIdentifier>{40FF7D5B-54AC-381F-BCD3-72991EBAF318}</UniqueIdentifier>
+    </Filter>
+    <ClInclude Include="..\..\Source\MistyPlanet\Public\Player\Projectile\DelayProjectile.h">
+      <Filter>Source\MistyPlanet\Public\Player\Projectile</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\MistyPlanet\Public\Player\Projectile\InstantProjectile.h">
+      <Filter>Source\MistyPlanet\Public\Player\Projectile</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\MistyPlanet\Public\Player\Projectile\PlaceableProjectile.h">
+      <Filter>Source\MistyPlanet\Public\Player\Projectile</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\MistyPlanet\Public\Player\Projectile\ProjectileBase.h">
+      <Filter>Source\MistyPlanet\Public\Player\Projectile</Filter>
+    </ClInclude>
+    <Filter Include="Source\MistyPlanet\Public\Player\Weapon">
+      <UniqueIdentifier>{93018784-4318-3C82-9B8A-26CBA710FA31}</UniqueIdentifier>
+    </Filter>
+    <ClInclude Include="..\..\Source\MistyPlanet\Public\Player\Weapon\AreaItem.h">
+      <Filter>Source\MistyPlanet\Public\Player\Weapon</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\MistyPlanet\Public\Player\Weapon\AreaProjectile.h">
+      <Filter>Source\MistyPlanet\Public\Player\Weapon</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\MistyPlanet\Public\Player\Weapon\BuffProjectile.h">
+      <Filter>Source\MistyPlanet\Public\Player\Weapon</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\MistyPlanet\Public\Player\Weapon\ConeProjectile.h">
+      <Filter>Source\MistyPlanet\Public\Player\Weapon</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\MistyPlanet\Public\Player\Weapon\FloatingOrb.h">
+      <Filter>Source\MistyPlanet\Public\Player\Weapon</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\MistyPlanet\Public\Player\Weapon\Grenade.h">
+      <Filter>Source\MistyPlanet\Public\Player\Weapon</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\MistyPlanet\Public\Player\Weapon\GrenadeSkill.h">
+      <Filter>Source\MistyPlanet\Public\Player\Weapon</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\MistyPlanet\Public\Player\Weapon\Laser.h">
+      <Filter>Source\MistyPlanet\Public\Player\Weapon</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\MistyPlanet\Public\Player\Weapon\LaserProjectile.h">
+      <Filter>Source\MistyPlanet\Public\Player\Weapon</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\MistyPlanet\Public\Player\Weapon\LauncherDataTable.h">
+      <Filter>Source\MistyPlanet\Public\Player\Weapon</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\MistyPlanet\Public\Player\Weapon\LightningGeneratorProjectile.h">
+      <Filter>Source\MistyPlanet\Public\Player\Weapon</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\MistyPlanet\Public\Player\Weapon\MyProjectileSystem.h">
+      <Filter>Source\MistyPlanet\Public\Player\Weapon</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\MistyPlanet\Public\Player\Weapon\Projectile.cpp">
+      <Filter>Source\MistyPlanet\Public\Player\Weapon</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\MistyPlanet\Public\Player\Weapon\Projectile.h">
+      <Filter>Source\MistyPlanet\Public\Player\Weapon</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\MistyPlanet\Public\Player\Weapon\ProjectileRocket.cpp">
+      <Filter>Source\MistyPlanet\Public\Player\Weapon</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\MistyPlanet\Public\Player\Weapon\ProjectileRocket.h">
+      <Filter>Source\MistyPlanet\Public\Player\Weapon</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\MistyPlanet\Public\Player\Weapon\ProjectileWeapon.cpp">
+      <Filter>Source\MistyPlanet\Public\Player\Weapon</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\MistyPlanet\Public\Player\Weapon\ProjectileWeapon.h">
+      <Filter>Source\MistyPlanet\Public\Player\Weapon</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\MistyPlanet\Public\Player\Weapon\RotatingSphere.h">
+      <Filter>Source\MistyPlanet\Public\Player\Weapon</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\MistyPlanet\Public\Player\Weapon\ShieldAndShockWaves.h">
+      <Filter>Source\MistyPlanet\Public\Player\Weapon</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\MistyPlanet\Public\Player\Weapon\ShieldProjectile.h">
+      <Filter>Source\MistyPlanet\Public\Player\Weapon</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\MistyPlanet\Public\Player\Weapon\ShieldProjectileToOther.h">
+      <Filter>Source\MistyPlanet\Public\Player\Weapon</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\MistyPlanet\Public\Player\Weapon\ShieldToOther.h">
+      <Filter>Source\MistyPlanet\Public\Player\Weapon</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\MistyPlanet\Public\Player\Weapon\SpiralProjectile.h">
+      <Filter>Source\MistyPlanet\Public\Player\Weapon</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\MistyPlanet\Public\Player\Weapon\SpiralProjectileLauncher.h">
+      <Filter>Source\MistyPlanet\Public\Player\Weapon</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\MistyPlanet\Public\Player\Weapon\SpiralProjectileNew.h">
+      <Filter>Source\MistyPlanet\Public\Player\Weapon</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\MistyPlanet\Public\Player\Weapon\TeleporterProjectile.h">
+      <Filter>Source\MistyPlanet\Public\Player\Weapon</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\MistyPlanet\Public\Player\Weapon\TeleportPoint.h">
+      <Filter>Source\MistyPlanet\Public\Player\Weapon</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\MistyPlanet\Public\Player\Weapon\ThreeProjectile.h">
+      <Filter>Source\MistyPlanet\Public\Player\Weapon</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\MistyPlanet\Public\Player\Weapon\Weapon.cpp">
+      <Filter>Source\MistyPlanet\Public\Player\Weapon</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\MistyPlanet\Public\Player\Weapon\Weapon.h">
+      <Filter>Source\MistyPlanet\Public\Player\Weapon</Filter>
+    </ClInclude>
+    <Filter Include="Source\MistyPlanet\Public\Struct">
+      <UniqueIdentifier>{C74F3AAF-8794-3860-9061-C5274077B160}</UniqueIdentifier>
+    </Filter>
+    <ClInclude Include="..\..\Source\MistyPlanet\Public\Struct\AllItemBuffDetail.h">
+      <Filter>Source\MistyPlanet\Public\Struct</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\MistyPlanet\Public\Struct\ProJectileParams.h">
+      <Filter>Source\MistyPlanet\Public\Struct</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\MistyPlanet\Public\Struct\StartAttributeSet.h">
+      <Filter>Source\MistyPlanet\Public\Struct</Filter>
+    </ClInclude>
+    <Filter Include="Source\MistyPlanet\Public\TeachLevel">
+      <UniqueIdentifier>{C60006F0-A624-3EF5-9298-865161B9362B}</UniqueIdentifier>
+    </Filter>
+    <ClInclude Include="..\..\Source\MistyPlanet\Public\TeachLevel\RoomTwoMechanism.h">
+      <Filter>Source\MistyPlanet\Public\TeachLevel</Filter>
+    </ClInclude>
+    <Filter Include="Source\MistyPlanet\Public\UI">
+      <UniqueIdentifier>{4E9A6FD1-541D-3C0E-B562-9E6955B5C17A}</UniqueIdentifier>
+    </Filter>
+    <ClInclude Include="..\..\Source\MistyPlanet\Public\UI\UIManager.h">
+      <Filter>Source\MistyPlanet\Public\UI</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\MistyPlanet\Public\UI\WBP_CombatUI.h">
+      <Filter>Source\MistyPlanet\Public\UI</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\MistyPlanet\Public\UI\WBP_TaskEntry.h">
+      <Filter>Source\MistyPlanet\Public\UI</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\MistyPlanet\Public\UI\WBP_TaskUI.h">
+      <Filter>Source\MistyPlanet\Public\UI</Filter>
+    </ClInclude>
+  </ItemGroup>
+</Project>

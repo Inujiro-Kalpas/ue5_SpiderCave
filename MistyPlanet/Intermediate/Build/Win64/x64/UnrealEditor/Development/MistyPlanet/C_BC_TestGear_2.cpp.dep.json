@@ -1,0 +1,32 @@
+{
+    "Version": "1.2",
+    "Data": {
+        "Source": "c:\\users\\14679\\documents\\zzz_fast_ue_project\\mistyplanet(1)\\source\\mistyplanet\\private\\kits\\buffs\\c_bc_testgear_2.cpp",
+        "ProvidedModule": "",
+        "PCH": "c:\\users\\14679\\documents\\zzz_fast_ue_project\\mistyplanet(1)\\intermediate\\build\\win64\\x64\\mistyplaneteditor\\development\\unrealed\\sharedpch.unrealed.project.valapi.cpp20.h.pch",
+        "Includes": [
+            "c:\\users\\14679\\documents\\zzz_fast_ue_project\\mistyplanet(1)\\intermediate\\build\\win64\\x64\\unrealeditor\\development\\mistyplanet\\definitions.mistyplanet.h",
+            "c:\\users\\14679\\documents\\zzz_fast_ue_project\\mistyplanet(1)\\source\\mistyplanet\\public\\kits\\buffs\\c_bc_testgear_2.h",
+            "c:\\users\\14679\\documents\\zzz_fast_ue_project\\mistyplanet(1)\\source\\mistyplanet\\public\\kits\\c_buffbasecomp.h",
+            "c:\\users\\14679\\documents\\zzz_fast_ue_project\\mistyplanet(1)\\source\\mistyplanet\\public\\kits\\c_attributecomp.h",
+            "c:\\users\\14679\\documents\\zzz_fast_ue_project\\mistyplanet(1)\\intermediate\\build\\win64\\unrealeditor\\inc\\mistyplanet\\uht\\c_attributecomp.generated.h",
+            "c:\\users\\14679\\documents\\zzz_fast_ue_project\\mistyplanet(1)\\source\\mistyplanet\\public\\struct\\allitembuffdetail.h",
+            "c:\\program files\\epic games\\ue_5.4\\engine\\plugins\\runtime\\gameplayabilities\\source\\gameplayabilities\\public\\gameplayeffecttypes.h",
+            "c:\\program files\\epic games\\ue_5.4\\engine\\plugins\\runtime\\gameplayabilities\\source\\gameplayabilities\\public\\activegameplayeffecthandle.h",
+            "c:\\program files\\epic games\\ue_5.4\\engine\\plugins\\runtime\\gameplayabilities\\intermediate\\build\\win64\\unrealeditor\\inc\\gameplayabilities\\uht\\activegameplayeffecthandle.generated.h",
+            "c:\\program files\\epic games\\ue_5.4\\engine\\plugins\\runtime\\gameplayabilities\\source\\gameplayabilities\\public\\gameplayeffectattributecapturedefinition.h",
+            "c:\\program files\\epic games\\ue_5.4\\engine\\plugins\\runtime\\gameplayabilities\\source\\gameplayabilities\\public\\attributeset.h",
+            "c:\\program files\\epic games\\ue_5.4\\engine\\plugins\\runtime\\gameplayabilities\\intermediate\\build\\win64\\unrealeditor\\inc\\gameplayabilities\\uht\\attributeset.generated.h",
+            "c:\\program files\\epic games\\ue_5.4\\engine\\plugins\\runtime\\gameplayabilities\\intermediate\\build\\win64\\unrealeditor\\inc\\gameplayabilities\\uht\\gameplayeffectattributecapturedefinition.generated.h",
+            "c:\\program files\\epic games\\ue_5.4\\engine\\source\\runtime\\gameplaytags\\classes\\gameplaytagcontainer.h",
+            "c:\\program files\\epic games\\ue_5.4\\engine\\source\\runtime\\core\\public\\misc\\comparisonutility.h",
+            "c:\\program files\\epic games\\ue_5.4\\engine\\intermediate\\build\\win64\\unrealeditor\\inc\\gameplaytags\\uht\\gameplaytagcontainer.generated.h",
+            "c:\\program files\\epic games\\ue_5.4\\engine\\plugins\\runtime\\gameplayabilities\\intermediate\\build\\win64\\unrealeditor\\inc\\gameplayabilities\\uht\\gameplayeffecttypes.generated.h",
+            "c:\\users\\14679\\documents\\zzz_fast_ue_project\\mistyplanet(1)\\intermediate\\build\\win64\\unrealeditor\\inc\\mistyplanet\\uht\\allitembuffdetail.generated.h",
+            "c:\\users\\14679\\documents\\zzz_fast_ue_project\\mistyplanet(1)\\intermediate\\build\\win64\\unrealeditor\\inc\\mistyplanet\\uht\\c_buffbasecomp.generated.h",
+            "c:\\users\\14679\\documents\\zzz_fast_ue_project\\mistyplanet(1)\\intermediate\\build\\win64\\unrealeditor\\inc\\mistyplanet\\uht\\c_bc_testgear_2.generated.h"
+        ],
+        "ImportedModules": [],
+        "ImportedHeaderUnits": []
+    }
+}

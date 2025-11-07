@@ -1,0 +1,19 @@
+{
+    "Version": "1.2",
+    "Data": {
+        "Source": "c:\\users\\14679\\documents\\zzz_fast_ue_project\\mistyplanet(1)\\source\\mistyplanet\\private\\ai\\c_bfl_tripo.cpp",
+        "ProvidedModule": "",
+        "PCH": "c:\\users\\14679\\documents\\zzz_fast_ue_project\\mistyplanet(1)\\intermediate\\build\\win64\\x64\\mistyplaneteditor\\development\\unrealed\\sharedpch.unrealed.project.valapi.cpp20.h.pch",
+        "Includes": [
+            "c:\\users\\14679\\documents\\zzz_fast_ue_project\\mistyplanet(1)\\intermediate\\build\\win64\\x64\\unrealeditor\\development\\mistyplanet\\definitions.mistyplanet.h",
+            "c:\\users\\14679\\documents\\zzz_fast_ue_project\\mistyplanet(1)\\source\\mistyplanet\\public\\ai\\c_bfl_tripo.h",
+            "c:\\users\\14679\\documents\\zzz_fast_ue_project\\mistyplanet(1)\\intermediate\\build\\win64\\unrealeditor\\inc\\mistyplanet\\uht\\c_bfl_tripo.generated.h",
+            "c:\\program files\\epic games\\ue_5.4\\engine\\source\\runtime\\online\\http\\public\\interfaces\\ihttprequest.h",
+            "c:\\program files\\epic games\\ue_5.4\\engine\\source\\runtime\\online\\http\\public\\interfaces\\ihttpbase.h",
+            "c:\\program files\\epic games\\ue_5.4\\engine\\source\\runtime\\online\\http\\public\\httpmodule.h",
+            "c:\\program files\\epic games\\ue_5.4\\engine\\source\\runtime\\online\\http\\public\\interfaces\\ihttpresponse.h"
+        ],
+        "ImportedModules": [],
+        "ImportedHeaderUnits": []
+    }
+}

@@ -1,0 +1,11 @@
+{
+	"RemapUnityFiles": 
+	{
+		"Module.Tripo3D.cpp.obj": [
+			"Tripo3D.init.gen.cpp.obj",
+			"Tripo3DBPLibrary.gen.cpp.obj",
+			"Tripo3D.cpp.obj",
+			"Tripo3DBPLibrary.cpp.obj"
+		]
+	}
+}

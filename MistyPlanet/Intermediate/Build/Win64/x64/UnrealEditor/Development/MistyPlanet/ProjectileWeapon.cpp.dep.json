@@ -1,0 +1,21 @@
+{
+    "Version": "1.2",
+    "Data": {
+        "Source": "c:\\users\\14679\\documents\\zzz_fast_ue_project\\mistyplanet(1)\\source\\mistyplanet\\public\\player\\weapon\\projectileweapon.cpp",
+        "ProvidedModule": "",
+        "PCH": "c:\\users\\14679\\documents\\zzz_fast_ue_project\\mistyplanet(1)\\intermediate\\build\\win64\\x64\\mistyplaneteditor\\development\\unrealed\\sharedpch.unrealed.project.valapi.cpp20.h.pch",
+        "Includes": [
+            "c:\\users\\14679\\documents\\zzz_fast_ue_project\\mistyplanet(1)\\intermediate\\build\\win64\\x64\\unrealeditor\\development\\mistyplanet\\definitions.mistyplanet.h",
+            "c:\\users\\14679\\documents\\zzz_fast_ue_project\\mistyplanet(1)\\source\\mistyplanet\\public\\player\\weapon\\projectileweapon.h",
+            "c:\\users\\14679\\documents\\zzz_fast_ue_project\\mistyplanet(1)\\source\\mistyplanet\\public\\player\\weapon\\weapon.h",
+            "c:\\users\\14679\\documents\\zzz_fast_ue_project\\mistyplanet(1)\\intermediate\\build\\win64\\unrealeditor\\inc\\mistyplanet\\uht\\weapon.generated.h",
+            "c:\\users\\14679\\documents\\zzz_fast_ue_project\\mistyplanet(1)\\intermediate\\build\\win64\\unrealeditor\\inc\\mistyplanet\\uht\\projectileweapon.generated.h",
+            "c:\\program files\\epic games\\ue_5.4\\engine\\source\\runtime\\engine\\classes\\engine\\skeletalmeshsocket.h",
+            "c:\\program files\\epic games\\ue_5.4\\engine\\intermediate\\build\\win64\\unrealeditor\\inc\\engine\\uht\\skeletalmeshsocket.generated.h",
+            "c:\\users\\14679\\documents\\zzz_fast_ue_project\\mistyplanet(1)\\source\\mistyplanet\\public\\player\\weapon\\projectile.h",
+            "c:\\users\\14679\\documents\\zzz_fast_ue_project\\mistyplanet(1)\\intermediate\\build\\win64\\unrealeditor\\inc\\mistyplanet\\uht\\projectile.generated.h"
+        ],
+        "ImportedModules": [],
+        "ImportedHeaderUnits": []
+    }
+}

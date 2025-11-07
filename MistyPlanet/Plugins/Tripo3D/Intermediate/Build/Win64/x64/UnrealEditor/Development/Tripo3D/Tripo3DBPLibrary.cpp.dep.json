@@ -1,0 +1,16 @@
+{
+    "Version": "1.2",
+    "Data": {
+        "Source": "c:\\users\\14679\\documents\\zzz_fast_ue_project\\mistyplanet(1)\\plugins\\tripo3d\\source\\tripo3d\\private\\tripo3dbplibrary.cpp",
+        "ProvidedModule": "",
+        "PCH": "c:\\users\\14679\\documents\\zzz_fast_ue_project\\mistyplanet(1)\\intermediate\\build\\win64\\x64\\mistyplaneteditor\\development\\unrealed\\sharedpch.unrealed.project.valapi.cpp20.h.pch",
+        "Includes": [
+            "c:\\users\\14679\\documents\\zzz_fast_ue_project\\mistyplanet(1)\\plugins\\tripo3d\\intermediate\\build\\win64\\x64\\unrealeditor\\development\\tripo3d\\definitions.tripo3d.h",
+            "c:\\users\\14679\\documents\\zzz_fast_ue_project\\mistyplanet(1)\\plugins\\tripo3d\\source\\tripo3d\\public\\tripo3dbplibrary.h",
+            "c:\\users\\14679\\documents\\zzz_fast_ue_project\\mistyplanet(1)\\plugins\\tripo3d\\intermediate\\build\\win64\\unrealeditor\\inc\\tripo3d\\uht\\tripo3dbplibrary.generated.h",
+            "c:\\users\\14679\\documents\\zzz_fast_ue_project\\mistyplanet(1)\\plugins\\tripo3d\\source\\tripo3d\\public\\tripo3d.h"
+        ],
+        "ImportedModules": [],
+        "ImportedHeaderUnits": []
+    }
+}

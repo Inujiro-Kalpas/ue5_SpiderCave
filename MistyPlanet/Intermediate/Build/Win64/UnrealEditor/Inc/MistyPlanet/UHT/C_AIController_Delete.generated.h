@@ -1,0 +1,54 @@
+// Copyright Epic Games, Inc. All Rights Reserved.
+/*===========================================================================
+	Generated code exported from UnrealHeaderTool.
+	DO NOT modify this manually! Edit the corresponding .h files instead!
+===========================================================================*/
+
+// IWYU pragma: private, include "AI/C_AIController_Delete.h"
+#include "UObject/ObjectMacros.h"
+#include "UObject/ScriptMacros.h"
+
+PRAGMA_DISABLE_DEPRECATION_WARNINGS
+#ifdef MISTYPLANET_C_AIController_Delete_generated_h
+#error "C_AIController_Delete.generated.h already included, missing '#pragma once' in C_AIController_Delete.h"
+#endif
+#define MISTYPLANET_C_AIController_Delete_generated_h
+
+#define FID_Users_14679_Documents_ZZZ_Fast_UE_Project_MistyPlanet_1__Source_MistyPlanet_Public_AI_C_AIController_Delete_h_15_INCLASS_NO_PURE_DECLS \
+private: \
+	static void StaticRegisterNativesAC_AIController_Delete(); \
+	friend struct Z_Construct_UClass_AC_AIController_Delete_Statics; \
+public: \
+	DECLARE_CLASS(AC_AIController_Delete, AAIController, COMPILED_IN_FLAGS(0 | CLASS_Config), CASTCLASS_None, TEXT("/Script/MistyPlanet"), NO_API) \
+	DECLARE_SERIALIZER(AC_AIController_Delete)
+
+
+#define FID_Users_14679_Documents_ZZZ_Fast_UE_Project_MistyPlanet_1__Source_MistyPlanet_Public_AI_C_AIController_Delete_h_15_ENHANCED_CONSTRUCTORS \
+private: \
+	/** Private move- and copy-constructors, should never be used */ \
+	AC_AIController_Delete(AC_AIController_Delete&&); \
+	AC_AIController_Delete(const AC_AIController_Delete&); \
+public: \
+	DECLARE_VTABLE_PTR_HELPER_CTOR(NO_API, AC_AIController_Delete); \
+	DEFINE_VTABLE_PTR_HELPER_CTOR_CALLER(AC_AIController_Delete); \
+	DEFINE_DEFAULT_CONSTRUCTOR_CALL(AC_AIController_Delete) \
+	NO_API virtual ~AC_AIController_Delete();
+
+
+#define FID_Users_14679_Documents_ZZZ_Fast_UE_Project_MistyPlanet_1__Source_MistyPlanet_Public_AI_C_AIController_Delete_h_12_PROLOG
+#define FID_Users_14679_Documents_ZZZ_Fast_UE_Project_MistyPlanet_1__Source_MistyPlanet_Public_AI_C_AIController_Delete_h_15_GENERATED_BODY \
+PRAGMA_DISABLE_DEPRECATION_WARNINGS \
+public: \
+	FID_Users_14679_Documents_ZZZ_Fast_UE_Project_MistyPlanet_1__Source_MistyPlanet_Public_AI_C_AIController_Delete_h_15_INCLASS_NO_PURE_DECLS \
+	FID_Users_14679_Documents_ZZZ_Fast_UE_Project_MistyPlanet_1__Source_MistyPlanet_Public_AI_C_AIController_Delete_h_15_ENHANCED_CONSTRUCTORS \
+private: \
+PRAGMA_ENABLE_DEPRECATION_WARNINGS
+
+
+template<> MISTYPLANET_API UClass* StaticClass<class AC_AIController_Delete>();
+
+#undef CURRENT_FILE_ID
+#define CURRENT_FILE_ID FID_Users_14679_Documents_ZZZ_Fast_UE_Project_MistyPlanet_1__Source_MistyPlanet_Public_AI_C_AIController_Delete_h
+
+
+PRAGMA_ENABLE_DEPRECATION_WARNINGS

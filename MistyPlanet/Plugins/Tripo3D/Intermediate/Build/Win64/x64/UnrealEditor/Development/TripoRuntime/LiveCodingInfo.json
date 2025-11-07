@@ -1,0 +1,13 @@
+{
+	"RemapUnityFiles": 
+	{
+		"Module.TripoRuntime.cpp.obj": [
+			"TripoBPLibrary.gen.cpp.obj",
+			"TripoRuntime.init.gen.cpp.obj",
+			"TripoVersion.gen.cpp.obj",
+			"TripoBPLibrary.cpp.obj",
+			"TripoRuntime.cpp.obj",
+			"TripoVersion.cpp.obj"
+		]
+	}
+}

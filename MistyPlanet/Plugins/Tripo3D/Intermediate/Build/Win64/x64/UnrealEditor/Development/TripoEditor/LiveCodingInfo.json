@@ -1,0 +1,11 @@
+{
+	"RemapUnityFiles": 
+	{
+		"Module.TripoEditor.cpp.obj": [
+			"TripoBPEditorLibrary.gen.cpp.obj",
+			"TripoEditor.init.gen.cpp.obj",
+			"TripoBPEditorLibrary.cpp.obj",
+			"TripoEditor.cpp.obj"
+		]
+	}
+}

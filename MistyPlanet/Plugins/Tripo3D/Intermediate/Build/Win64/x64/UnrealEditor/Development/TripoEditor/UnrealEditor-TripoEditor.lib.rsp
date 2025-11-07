@@ -1,0 +1,14 @@
+/NOLOGO
+/errorReport:prompt
+/MACHINE:x64
+/SUBSYSTEM:WINDOWS
+/DEF
+/NAME:"UnrealEditor-TripoEditor.dll"
+/IGNORE:4221
+/NODEFAULTLIB
+"C:\Users\14679\Documents\ZZZ_Fast_UE_Project\MistyPlanet(1)\Intermediate\Build\Win64\x64\MistyPlanetEditor\Development\UnrealEd\SharedPCH.UnrealEd.Project.ValApi.Cpp20.h.obj"
+"C:\Users\14679\Documents\ZZZ_Fast_UE_Project\MistyPlanet(1)\Plugins\Tripo3D\Intermediate\Build\Win64\x64\UnrealEditor\Development\TripoEditor\Module.TripoEditor.cpp.obj"
+"C:\Users\14679\Documents\ZZZ_Fast_UE_Project\MistyPlanet(1)\Plugins\Tripo3D\Intermediate\Build\Win64\x64\UnrealEditor\Development\TripoEditor\TripoBPEditorLibrary.cpp.obj"
+"C:\Users\14679\Documents\ZZZ_Fast_UE_Project\MistyPlanet(1)\Plugins\Tripo3D\Intermediate\Build\Win64\x64\UnrealEditor\Development\TripoEditor\TripoEditor.cpp.obj"
+"C:\Users\14679\Documents\ZZZ_Fast_UE_Project\MistyPlanet(1)\Plugins\Tripo3D\Intermediate\Build\Win64\x64\UnrealEditor\Development\TripoEditor\Default.rc2.res"
+/OUT:"C:\Users\14679\Documents\ZZZ_Fast_UE_Project\MistyPlanet(1)\Plugins\Tripo3D\Intermediate\Build\Win64\x64\UnrealEditor\Development\TripoEditor\UnrealEditor-TripoEditor.lib"

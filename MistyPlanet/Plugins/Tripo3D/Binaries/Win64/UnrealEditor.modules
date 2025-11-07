@@ -1,0 +1,9 @@
+{
+	"BuildId": "33043543",
+	"Modules": 
+	{
+		"Tripo3D": "UnrealEditor-Tripo3D.dll",
+		"TripoEditor": "UnrealEditor-TripoEditor.dll",
+		"TripoRuntime": "UnrealEditor-TripoRuntime.dll"
+	}
+}
